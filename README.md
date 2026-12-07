@@ -1,7 +1,5 @@
 # Yu Sleep Drops Reviews and Complaints: What the 2026 Ingredient and Safety Check Reveals
 
----
-
 > **Quick Verdict:** Yu Sleep is a liquid sleep supplement combining 0.9 mg of melatonin, Vitamins B2 and B6, Tart Cherry, Magnesium Glycinate, Apigenin, Lemon Balm, 5-HTP, L-Theanine, and GABA. Its multi-ingredient formula offers an interesting approach to nighttime relaxation, but it's not a proven insomnia treatment. The biggest concern is its 637 mg proprietary blend, which doesn't disclose individual ingredient amounts, making its effectiveness difficult to assess. Although marketing materials advertise a 60-day money-back guarantee, buyers should verify the applicable refund conditions before ordering. Worth researching, but not a supplement I'd recommend buying based on marketing promises alone.
 
 ---
